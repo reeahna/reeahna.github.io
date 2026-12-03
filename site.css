@@ -478,3 +478,6 @@ a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em
 
 /* small external-link icon after "Resume" in the navigation (it opens the PDF in a new tab) */
 .ext-icon { width: 0.7em; height: 0.7em; margin-left: 0.3em; fill: none; stroke: currentColor; stroke-width: 1.6; stroke-linecap: round; stroke-linejoin: round; opacity: 0.75; flex: none; }
+
+/* phones: slightly narrower contact buttons so Email, LinkedIn and Resume (now with arrows) stay on one row */
+@media (max-width: 30rem) { .contact-actions .btn { padding: 0 var(--space-md); } }

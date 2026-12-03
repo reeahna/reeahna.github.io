@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Personal Finance Hub: case study, Reeahna Abraham</title>
+<meta name="description" content="A private finance app that runs on my own computer, where correctness comes before features.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;800&family=Figtree:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e4704f'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='18' text-anchor='middle' fill='%231c2230'%3ER%3C/text%3E%3C/svg%3E">
+<script defer src="site.js"></script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="container head-row">
+    <nav aria-label="Main"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="about.html">About</a></li><li><a href="resume.html">Resume</a></li></ul></nav>
+    <ul class="contact contact--head" aria-label="Contact"><li><a href="https://www.linkedin.com/in/reeahnaabraham" rel="noopener">LinkedIn</a></li><li><a href="mailto:reeahnaabraham@outlook.com">Email</a></li></ul>
+  </div>
+</header>
+<main id="main" class="case case--finance">
+  <section class="case-hero project--finance" aria-labelledby="case-h">
+    <div class="container case-hero-grid">
+      <p class="crumb"><a href="projects.html">Projects</a></p>
+      <h1 id="case-h">Personal Finance Hub</h1>
+      <p class="lead">A private finance app that runs on my own computer, where correctness comes before features.</p>
+      <dl class="meta"><div><dt>What</dt><dd>Local-first web app for one person</dd></div><div><dt>Built with</dt><dd>Next.js, TypeScript, SQLite, Prisma</dd></div><div><dt>Status</dt><dd>In active development</dd></div></dl>
+      
+    </div>
+  </section>
+  <div class="case-figure project--finance"><div class="container"><figure class="shot shot--image" data-fig="finance" data-reveal><div class="shot-frame" style="aspect-ratio:1440/1070"><img src="img/finance.jpg" alt="Personal Finance Hub&#x27;s overview screen filled with invented demo data: net worth, cash, investments, spending this month, a net worth history chart and spending by category" width="1440" height="1070" loading="lazy" decoding="async"><span class="marker" style="--x:34%;--y:27%" aria-hidden="true" data-n="1">1</span><span class="marker" style="--x:54%;--y:27%" aria-hidden="true" data-n="2">2</span><span class="marker" style="--x:92%;--y:66%" aria-hidden="true" data-n="3">3</span></div><figcaption>Overview with the app&#x27;s own invented demo data, Dec 2, 2026. No real finances.</figcaption></figure></div></div>
+  <div class="container case-body">
+    <section class="case-sec" aria-labelledby="finance-s1"><h2 id="finance-s1">The problem</h2><p>I wanted one place to see bank, card, investment and retirement accounts without handing my data to a cloud service or connecting live bank logins.</p></section><section class="case-sec" aria-labelledby="finance-s2"><h2 id="finance-s2">What I built</h2><p>A single-user web app that runs only on my own computer. It imports CSV exports from financial sites (Empower first) and covers overview, transactions, budgets, accounts, investments, goals and reports.</p><p>A review center lists imported transactions that need a decision, so I confirm each one myself.</p></section><section class="case-sec" aria-labelledby="finance-s3"><h2 id="finance-s3">Rules it never breaks</h2><p>Money is stored as whole cents. A missing value shows as unavailable, never as a guess. Transfers between my own accounts are never income or spending, and holdings are never counted twice with their parent account.</p><p>The app listens only on this computer (127.0.0.1), and its data folder must sit outside the project folder and outside synced folders, so financial data can&#x27;t end up in Git or the cloud. There is no telemetry and no AI inside the app.</p></section>
+    <section class="case-sec case-sec--notes" aria-labelledby="finance-dec"><h2 id="finance-dec">Key decisions</h2><ol class="notes" data-for="finance" aria-label="Decisions in Personal Finance Hub"><li data-n="1"><span class="mark" aria-hidden="true">1</span><p>Money is stored as whole cents, never as floating point.</p></li><li data-n="2"><span class="mark" aria-hidden="true">2</span><p>An estimate is labelled as not verified, never shown as a real balance.</p></li><li data-n="3"><span class="mark" aria-hidden="true">3</span><p>Transfers between my own accounts, like a card payment, never count as spending.</p></li></ol></section>
+    <section class="case-sec case-sec--wide" aria-labelledby="finance-num"><h2 id="finance-num">By the numbers</h2><dl class="facts facts--case" data-reveal><div><dd>7</dd><dt>app sections, from budgets to reports</dt></div><div><dd>0</dd><dt>cloud services, telemetry or bank connections</dt></div><div><dd>490</dd><dt>automated tests (Nov 21, 2026)</dt></div></dl></section>
+    <section class="case-sec" aria-labelledby="finance-role"><h2 id="finance-role">My role</h2><p>I set the financial rules, the privacy rules and the order of work, and I approve every phase before the next one starts. Claude Code implemented most of the code under my direction and review.</p></section>
+  </div>
+  <nav class="next project--capstone" aria-label="Next case study">
+    <div class="container"><a href="capstone.html"><span class="next-label">Next case study</span><span class="next-title">Forecasting capstone</span><span class="next-line">Machine learning for capacity planning</span></a></div>
+  </nav>
+</main>
+</body>
+</html>

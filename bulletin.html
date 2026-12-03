@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bulletin: case study, Reeahna Abraham</title>
+<meta name="description" content="A live events site for college towns, built from hundreds of local websites.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;800&family=Figtree:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e4704f'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='18' text-anchor='middle' fill='%231c2230'%3ER%3C/text%3E%3C/svg%3E">
+<script defer src="site.js"></script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="container head-row">
+    <nav aria-label="Main"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="about.html">About</a></li><li><a href="resume.html">Resume</a></li></ul></nav>
+    <ul class="contact contact--head" aria-label="Contact"><li><a href="https://www.linkedin.com/in/reeahnaabraham" rel="noopener">LinkedIn</a></li><li><a href="mailto:reeahnaabraham@outlook.com">Email</a></li></ul>
+  </div>
+</header>
+<main id="main" class="case case--bulletin">
+  <section class="case-hero project--bulletin" aria-labelledby="case-h">
+    <div class="container case-hero-grid">
+      <p class="crumb"><a href="projects.html">Projects</a></p>
+      <h1 id="case-h">Bulletin</h1>
+      <p class="lead">A live events site for college towns, built from hundreds of local websites.</p>
+      <dl class="meta"><div><dt>What</dt><dd>Live web app</dd></div><div><dt>Built with</dt><dd>Python, FastAPI, SQLAlchemy, SQLite and PostgreSQL, Playwright, Groq</dd></div><div><dt>Status</dt><dd>Live, updated daily</dd></div></dl>
+      <p class="actions"><a class="btn btn--primary" href="https://city-events-ryjd.onrender.com/" rel="noopener">Visit the live site</a></p>
+    </div>
+  </section>
+  <div class="case-figure project--bulletin"><div class="container"><figure class="shot shot--image" data-fig="bulletin" data-reveal><div class="shot-frame" style="aspect-ratio:800/500"><img src="img/bulletin.jpg" alt="Bulletin&#x27;s Bloomington page on the live site: 1,363 upcoming events gathered from 14 local sources, listed with dates, venues and category labels" width="800" height="500" loading="lazy" decoding="async"><span class="marker" style="--x:61%;--y:31%" aria-hidden="true" data-n="1">1</span><span class="marker" style="--x:32%;--y:51%" aria-hidden="true" data-n="2">2</span><span class="marker" style="--x:30%;--y:81%" aria-hidden="true" data-n="3">3</span></div><figcaption>Captured from the live site, Dec 2, 2026.</figcaption></figure></div></div>
+  <div class="container case-body">
+    <section class="case-sec" aria-labelledby="bulletin-s1"><h2 id="bulletin-s1">The problem</h2><p>Events in a college town are spread across university calendars, city pages and venue sites. Finding them means checking many places, one town at a time.</p></section><section class="case-sec" aria-labelledby="bulletin-s2"><h2 id="bulletin-s2">What I built</h2><p>Bulletin imports event listings from each town&#x27;s local websites on a schedule and shows them town by town, with a public page per town and an admin area for towns, sources and events.</p><p>A web process serves the pages. A separate scheduler process re-reads each approved source, usually once a day, so the website itself never runs the collection.</p></section><section class="case-sec" aria-labelledby="bulletin-s3"><h2 id="bulletin-s3">How collection works</h2><p>Every source goes through the same pipeline: fetch, detect the listing format, extract, normalize, validate and merge duplicates.</p><p>Eleven extraction patterns cover the common formats, from WordPress and calendar feeds to structured data in the page. A source that needs JavaScript can go through a restricted headless browser.</p><p>A site&#x27;s behaviour is plain, validated configuration, never code written for one website, so adding a town means adding sources, not writing a scraper.</p></section>
+    <section class="case-sec case-sec--notes" aria-labelledby="bulletin-dec"><h2 id="bulletin-dec">Key decisions</h2><ol class="notes" data-for="bulletin" aria-label="Decisions in Bulletin"><li data-n="1"><span class="mark" aria-hidden="true">1</span><p>Pages build themselves from local websites: Bloomington&#x27;s draws on 14 sources, re-read on a schedule.</p></li><li data-n="2"><span class="mark" aria-hidden="true">2</span><p>Duplicates across a town&#x27;s websites merge into one listing.</p></li><li data-n="3"><span class="mark" aria-hidden="true">3</span><p>An LLM (Groq) screens out events students would not attend.</p></li></ol></section>
+    <section class="case-sec case-sec--wide" aria-labelledby="bulletin-num"><h2 id="bulletin-num">By the numbers</h2><dl class="facts facts--case" data-reveal><div><dd>55,985</dd><dt>events collected in total, every stored listing, past and upcoming (Nov 29, 2026)</dt></div><div><dd>17,846</dd><dt>upcoming events on the live site, repeats removed (Dec 2, 2026)</dt></div><div><dd>384</dd><dt>local websites on file (Nov 29, 2026)</dt></div><div><dd>52</dd><dt>active college towns (Nov 29, 2026)</dt></div><div><dd>2,200+</dd><dt>automated tests, run against SQLite and PostgreSQL</dt></div></dl></section>
+    <section class="case-sec" aria-labelledby="bulletin-role"><h2 id="bulletin-role">My role</h2><p>I wrote the requirements and acceptance criteria, designed the filtering rules that remove irrelevant and duplicate events, and checked the results. Claude Code implemented most of the code under my direction and review.</p></section>
+  </div>
+  <nav class="next project--trading" aria-label="Next case study">
+    <div class="container"><a href="trading.html"><span class="next-label">Next case study</span><span class="next-title">AI Trading Team</span><span class="next-line">Multi-agent paper-trading system</span></a></div>
+  </nav>
+</main>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>AI Trading Team: case study, Reeahna Abraham</title>
+<meta name="description" content="AI agents run a paper-trading experiment, under rules that code enforces.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;800&family=Figtree:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e4704f'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='18' text-anchor='middle' fill='%231c2230'%3ER%3C/text%3E%3C/svg%3E">
+<script defer src="site.js"></script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="container head-row">
+    <nav aria-label="Main"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="about.html">About</a></li><li><a href="resume.html">Resume</a></li></ul></nav>
+    <ul class="contact contact--head" aria-label="Contact"><li><a href="https://www.linkedin.com/in/reeahnaabraham" rel="noopener">LinkedIn</a></li><li><a href="mailto:reeahnaabraham@outlook.com">Email</a></li></ul>
+  </div>
+</header>
+<main id="main" class="case case--trading">
+  <section class="case-hero project--trading" aria-labelledby="case-h">
+    <div class="container case-hero-grid">
+      <p class="crumb"><a href="projects.html">Projects</a></p>
+      <h1 id="case-h">AI Trading Team</h1>
+      <p class="lead">AI agents run a paper-trading experiment, under rules that code enforces.</p>
+      <dl class="meta"><div><dt>What</dt><dd>Research experiment, paper money only</dd></div><div><dt>Built with</dt><dd>Python, Alpaca paper API, SQLite, Streamlit, Claude</dd></div><div><dt>Status</dt><dd>60-day experiment in progress</dd></div></dl>
+      
+    </div>
+  </section>
+  <div class="case-figure project--trading"><div class="container"><figure class="shot shot--image" data-reveal><div class="shot-frame" style="aspect-ratio:1360/827"><img src="img/trading.jpg" alt="The trading team&#x27;s read-only dashboard showing today&#x27;s limits: new buys, same-day round trips, the daily loss pause, settled cash, open positions, cash, risk phase and the 35% cap" width="1360" height="827" loading="lazy" decoding="async"></div><figcaption>The read-only dashboard, shown with simulated data from the project&#x27;s sandbox rehearsal, not the live paper account.</figcaption></figure></div></div>
+  <div class="container case-body">
+    <section class="case-sec" aria-labelledby="trading-s1"><h2 id="trading-s1">The question</h2><p>How much can an evidence-driven team of AI agents grow $25 in 60 days under fixed rules, as if it were a real $25 cash account? It is paper money only: no real money is ever at risk.</p></section><section class="case-sec" aria-labelledby="trading-s2"><h2 id="trading-s2">What I built</h2><p>Each trading shift, Claude plays five roles in a fixed order from a written playbook: a Researcher gathers facts with sources, a Strategy Analyst brings the historical evidence, a Team Lead proposes, a Skeptic challenges, and a Trader places only what was decided.</p><p>Every order then passes a risk engine written in code. It enforces the hard limits (at most 3 new buys a day, at most 35% of the account in one holding, a pause after a 3% daily loss, settled cash only) and its veto is final.</p></section><section class="case-sec" aria-labelledby="trading-s3"><h2 id="trading-s3">How it is graded</h2><p>Every decision is recorded, holds included, and reviewed later. Results are graded on five separate questions: did it make money, did it beat a fair rules-following benchmark, was the return worth the risk, did it keep the rules, and is there enough evidence that it can repeat.</p><p>New strategy ideas are tested as experiments written down before they run, with walk-forward testing before a single look at a sealed holdout. A handful of trades is called too early to grade.</p></section><section class="case-sec" aria-labelledby="trading-s4"><h2 id="trading-s4">Results</h2><p>The experiment is still running. Results will be posted here when the 60 days end, with every number from the project&#x27;s own records.</p></section>
+    <section class="case-sec case-sec--wide" aria-labelledby="trading-dec"><h2 id="trading-dec">Key decisions</h2><div class="case-pair"><figure class="shot shot--flow" data-fig="trading" data-reveal><div class="shot-frame"><ol class="flow" aria-label="How a trade decision moves through the team"><li class="step"><strong>Researcher</strong><span>facts and sources</span></li><li class="step"><strong>Analyst</strong><span>past evidence</span></li><li class="step"><strong>Team Lead</strong><span>proposes a trade</span></li><li class="step"><span class="mark" aria-hidden="true" data-n="1">1</span><strong>Skeptic</strong><span>challenges it</span></li><li class="step step--code"><span class="mark" aria-hidden="true" data-n="2">2</span><strong>Risk engine</strong><span>code, final veto</span></li><li class="step"><strong>Trader</strong><span>places the order</span></li></ol><p class="flow-hold"><span class="mark" aria-hidden="true" data-n="3">3</span>all of it goes on the record</p></div><figcaption>How one decision moves through the team.</figcaption></figure><ol class="notes" data-for="trading" aria-label="Decisions in AI Trading Team"><li data-n="1"><span class="mark" aria-hidden="true">1</span><p>A Skeptic challenges every proposal before any trade.</p></li><li data-n="2"><span class="mark" aria-hidden="true">2</span><p>A risk engine in code checks every order; its veto is final.</p></li><li data-n="3"><span class="mark" aria-hidden="true">3</span><p>Every decision, holds included, is recorded and graded later.</p></li></ol></div></section>
+    <section class="case-sec case-sec--wide" aria-labelledby="trading-num"><h2 id="trading-num">By the numbers</h2><dl class="facts facts--case" data-reveal><div><dd>$25</dd><dt>practice account, paper money</dt></div><div><dd>60 days</dd><dt>experiment length</dt></div><div><dd>5</dd><dt>AI roles, plus a risk engine in code</dt></div><div><dd>1,100+</dd><dt>automated test functions in the code (Dec 2, 2026)</dt></div></dl></section>
+    <section class="case-sec" aria-labelledby="trading-role"><h2 id="trading-role">My role</h2><p>I designed the team, the rules and the grading, and I decide every rule change. Claude Code implemented most of the code under my direction and review.</p></section>
+  </div>
+  <nav class="next project--finance" aria-label="Next case study">
+    <div class="container"><a href="finance.html"><span class="next-label">Next case study</span><span class="next-title">Personal Finance Hub</span><span class="next-line">Privacy-first financial management</span></a></div>
+  </nav>
+</main>
+</body>
+</html>

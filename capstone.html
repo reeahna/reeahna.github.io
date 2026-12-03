@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forecasting capstone: case study, Reeahna Abraham</title>
+<meta name="description" content="A time-series model that forecasts workflow volume every 30 minutes, to support capacity planning.">
+
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=League+Spartan:wght@500;800&family=Figtree:wght@400;600&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23e4704f'/%3E%3Ctext x='16' y='23' font-family='Arial' font-weight='800' font-size='18' text-anchor='middle' fill='%231c2230'%3ER%3C/text%3E%3C/svg%3E">
+<script defer src="site.js"></script>
+
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="site-head">
+  <div class="container head-row">
+    <nav aria-label="Main"><ul class="nav"><li><a href="index.html">Home</a></li><li><a href="projects.html" aria-current="page">Projects</a></li><li><a href="about.html">About</a></li><li><a href="resume.html">Resume</a></li></ul></nav>
+    <ul class="contact contact--head" aria-label="Contact"><li><a href="https://www.linkedin.com/in/reeahnaabraham" rel="noopener">LinkedIn</a></li><li><a href="mailto:reeahnaabraham@outlook.com">Email</a></li></ul>
+  </div>
+</header>
+<main id="main" class="case case--capstone">
+  <section class="case-hero project--capstone" aria-labelledby="case-h">
+    <div class="container case-hero-grid">
+      <p class="crumb"><a href="projects.html">Projects</a></p>
+      <h1 id="case-h">Forecasting capstone</h1>
+      <p class="lead">A time-series model that forecasts workflow volume every 30 minutes, to support capacity planning.</p>
+      <dl class="meta"><div><dt>What</dt><dd>B.S. Data Science team capstone</dd></div><div><dt>Built with</dt><dd>Python, pandas, scikit-learn, LightGBM</dd></div><div><dt>Status</dt><dd>Complete</dd></div></dl>
+      
+    </div>
+  </section>
+  <div class="case-figure project--capstone"><div class="container"><figure class="shot shot--chart" data-reveal><div class="shot-frame"><svg class="chart" viewBox="0 0 400 300" role="img" aria-label="Bar chart: test RMSE fell from 3.71 for the first model to 0.91 for the final model"><text class="chart-title" x="24" y="34">Test RMSE, lower is better</text><line class="chart-base" x1="24" y1="252" x2="376" y2="252"/><rect class="bar bar--a" x="70" y="92" width="96" height="160" rx="6"/><rect class="bar bar--b" x="234" y="213" width="96" height="39" rx="6"/><text class="chart-val" x="118" y="80">3.71</text><text class="chart-val" x="282" y="201">0.91</text><text class="chart-lab" x="118" y="276">First model</text><text class="chart-sub" x="118" y="294">Ridge</text><text class="chart-lab" x="282" y="276">Final model</text><text class="chart-sub" x="282" y="294">LightGBM</text></svg></div><figcaption>Test RMSE of the first and final model, from my confirmed project records.</figcaption></figure></div></div>
+  <div class="container case-body">
+    <section class="case-sec" aria-labelledby="capstone-s1"><h2 id="capstone-s1">The problem</h2><p>Staffing and capacity planning need to know how much work is coming. The goal was to forecast workflow event volume in 30-minute intervals.</p></section><section class="case-sec" aria-labelledby="capstone-s2"><h2 id="capstone-s2">What we built</h2><p>A time-series forecasting model, developed over five versions, from a Ridge regression baseline to a final LightGBM model with 78 or more engineered lag, rolling and temporal features.</p><p>Each version was tuned, regularized and cross-validated to limit overfitting.</p></section>
+    <section class="case-sec case-sec--notes" aria-labelledby="capstone-dec"><h2 id="capstone-dec">Key decisions</h2><ol class="notes" data-for="capstone" aria-label="Decisions in Forecasting capstone"><li data-n="1"><span class="mark" aria-hidden="true">1</span><p>Forecasts built for staffing and capacity planning.</p></li><li data-n="2"><span class="mark" aria-hidden="true">2</span><p>Each version was tuned, regularized and cross-validated to limit overfitting.</p></li><li data-n="3"><span class="mark" aria-hidden="true">3</span><p>I cleaned the data and ran the exploratory analysis that found the time patterns behind volume.</p></li></ol></section>
+    <section class="case-sec case-sec--wide" aria-labelledby="capstone-num"><h2 id="capstone-num">By the numbers</h2><dl class="facts facts--case" data-reveal><div><dd>3.71</dd><dt>test RMSE of the first model</dt></div><div><dd>0.91</dd><dt>test RMSE of the final model</dt></div><div><dd>75%</dd><dt>lower test error</dt></div><div><dd>78+</dd><dt>engineered features</dt></div></dl></section>
+    <section class="case-sec" aria-labelledby="capstone-role"><h2 id="capstone-role">My role</h2><p>I cleaned the full dataset, ran the exploratory analysis that found the time patterns behind volume, and presented milestone reports to stakeholders at each checkpoint. It was a two-person project, and we took turns building the model versions.</p></section>
+  </div>
+  <nav class="next project--bulletin" aria-label="Next case study">
+    <div class="container"><a href="bulletin.html"><span class="next-label">Next case study</span><span class="next-title">Bulletin</span><span class="next-line">Automated event discovery platform</span></a></div>
+  </nav>
+</main>
+</body>
+</html>

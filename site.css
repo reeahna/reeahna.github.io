@@ -497,3 +497,23 @@ a { color: inherit; text-decoration-thickness: 2px; text-underline-offset: 0.2em
 @media (min-width: 64rem) { .totop { right: max(var(--space-lg), calc(env(safe-area-inset-right) + var(--space-lg))); bottom: var(--space-lg); } }
 @media (prefers-reduced-motion: reduce) { .totop { transform: none; transition: none; } }
 @media print { .totop { display: none !important; } }
+
+/* About photo (ahna, Dec 3, 2026): beside the introduction on wide screens, stacked under the heading on phones */
+.about-photo { display: block; grid-column: 9 / 13; grid-row: 1 / span 2; justify-self: end; align-self: center; width: 100%; max-width: 26rem; }
+.about-photo img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: var(--radius-card); }
+.about-hero:has(.about-photo) { align-items: start; }
+.about-hero:has(.about-photo) h1 { grid-column: 1 / 9; grid-row: 1; align-self: end; }
+.about-hero:has(.about-photo) .about-intro { grid-column: 1 / 9; grid-row: 2; max-width: 40rem; }
+@media (max-width: 60rem) {
+  /* tablets: same side-by-side layout as laptops */
+  .about-hero:has(.about-photo) h1, .about-hero:has(.about-photo) .about-intro { grid-column: 1 / 8; }
+  .about-photo { grid-column: 8 / 13; max-width: 20rem; }
+}
+@media (max-width: 40rem) {
+  /* phones: a smaller photo beside the heading, introduction full width underneath */
+  .about-hero:has(.about-photo) { align-items: end; }
+  .about-hero:has(.about-photo) h1 { grid-column: 1 / 8; grid-row: 1; }
+  .about-photo { grid-column: 8 / 13; grid-row: 1; max-width: 10rem; }
+  .about-hero:has(.about-photo) .about-intro { grid-column: 1 / -1; grid-row: 2; }
+}
+@media print { .about-photo { max-width: 2.5in; } }
